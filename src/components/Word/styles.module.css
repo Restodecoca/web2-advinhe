@@ -1,0 +1,26 @@
+.word {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+  margin: 32px 0;
+}
+
+.wordLetter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 54px;
+  height: 54px;
+  background: #EBEBFC;
+  border-radius: 10px;
+  font-family: 'Noto Sans', sans-serif;
+  font-weight: 700;
+  font-size: 32px;
+  color: #03AB4F;
+}
+
+.wordLetter.revealed {
+  background: #E1F5EC;
+}

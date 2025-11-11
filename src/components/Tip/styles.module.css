@@ -1,0 +1,68 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.tipTitle {
+  font-family: 'Noto Sans', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.attemptsNumber {
+  color: #E8891C;
+}
+
+.attemptsText {
+  color: #C3C3C3;
+}
+
+.restartButton {
+  background: transparent;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+}
+
+.tip {
+  display: flex;
+  align-items: center;
+  padding: 16px;
+  gap: 16px;
+  background: #EBEBFC;
+  border-radius: 10px;
+}
+
+.tipContent {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+.tipContentTitle {
+  font-family: 'Noto Sans', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  color: #4F4FB9;
+  margin: 0;
+}
+
+.tipDescription {
+  font-family: 'Noto Sans', sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  color: #4F4FB9;
+  margin: 0;
+}

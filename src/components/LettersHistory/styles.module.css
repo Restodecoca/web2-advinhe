@@ -1,0 +1,52 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+  margin-top: 32px;
+}
+
+.divider {
+  width: 100%;
+  border: none;
+  border-top: 1px solid #C3C3C3;
+  margin: 0;
+}
+
+.title {
+  font-family: 'Noto Sans', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  color: #32325F;
+}
+
+.letters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 12px;
+}
+
+.letter {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 7px;
+  font-family: 'Noto Sans', sans-serif;
+  font-weight: 500;
+  font-size: 20px;
+}
+
+.letter.correct {
+  background: #E1F5EC;
+  border: 1px solid #03AB4F;
+  color: #03AB4F;
+}
+
+.letter.incorrect {
+  background: #FFCF62;
+  border: 1px solid #691B0A;
+  color: #000000;
+}
